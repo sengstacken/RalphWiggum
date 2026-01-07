@@ -1,0 +1,4 @@
+{
+  "agentProvider": "claude",
+  "geminiModel": "gemini-1.5-pro"
+}

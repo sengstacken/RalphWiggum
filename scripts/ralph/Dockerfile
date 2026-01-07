@@ -17,6 +17,9 @@ RUN apt-get update && apt-get install -y \
 # Install Claude Code globally
 RUN npm install -g @anthropic-ai/claude-code
 
+# Install Google Gemini CLI globally
+RUN npm install -g @google/gemini-cli
+
 # Set working directory
 WORKDIR /app
 
